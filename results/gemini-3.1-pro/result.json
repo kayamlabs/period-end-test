@@ -999,5 +999,6 @@
  "dropped_episodes": {
   "seen": [],
   "hidden": []
- }
+ },
+ "gc_median_paired_drop": 0.09649556260156072
 }

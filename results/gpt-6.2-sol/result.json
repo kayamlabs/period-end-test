@@ -837,5 +837,6 @@
     "error": "ProviderError"
    }
   ]
- }
+ },
+ "gc_median_paired_drop": 0.5546854673545807
 }

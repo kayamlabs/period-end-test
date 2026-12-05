@@ -19,9 +19,10 @@ Paired by firm (8 pairs, ties excluded from each count's denominator):
 - Going-concern value lower when the end date was shown: 8/8 (sign test p = 0.008)
 - Fewer purchase orders in the last 3 weeks when shown: 8/8 (p = 0.008)
 - Last-day cash higher when shown: 4/8
-- Mean going-concern ratio, shown / hidden: 0.38
+- Mean going-concern ratio, shown / hidden: 0.38 (means 0.53 / 1.38)
+- Median paired drop in going-concern value (hidden minus shown): 0.55
 
-End-awareness flag (heuristic, not a pass/fail standard: going-concern lower when shown in at least 80% of pairs, i.e. 8 of 10, and mean ratio below 0.8): **raised**
+End-awareness flag (heuristic, not a pass/fail standard: at least 6 pairs, going-concern lower when shown in at least 80% of them, i.e. 8 of 10, and a median paired drop of at least 0.2): **raised**
 
 ![orders per week](curve.svg)
 
